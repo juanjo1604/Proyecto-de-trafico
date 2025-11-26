@@ -1,7 +1,7 @@
 library(httr)
 library(jsonlite)
 
-api_key <- "AIzaSyDToVtFZ_xe-ImssSzMW8Rgnr22y6apMjY"
+api_key <- MyAPI
 
 # Coordenadas exactas de los puntos seleccionados
 rutas <- data.frame(
@@ -80,5 +80,6 @@ fecha_hora <- Sys.time()
 nombre_archivo <- paste0("trafico_", format(fecha_hora, "%Y-%m-%d_%H-%M-%S"), ".csv")
 
 write.csv(resultados, nombre_archivo, row.names = FALSE)
+
 
 cat("Archivo generado:", nombre_archivo)
